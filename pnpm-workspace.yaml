@@ -1,3 +1,3 @@
 minimumReleaseAgeExclude:
-  - "@acidify/cecilia-plugin-sdk@0.29.0"
+  - "@acidify/cecilia-plugin-sdk"
   - "@saltify/typeproto@0.4.2"
