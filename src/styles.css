@@ -1,9 +1,25 @@
 .gci-trigger {
+  width: 2rem;
+  height: 2rem;
+  min-width: 2rem;
+  border-radius: 9999px;
   color: var(--muted);
+  flex-shrink: 0;
 }
 
 .gci-trigger:hover {
   color: var(--foreground);
+}
+
+.gci-trigger-icon {
+  display: inline-flex;
+  flex-shrink: 0;
+}
+
+.gci-trigger .gci-trigger-icon > svg {
+  width: 0.875rem;
+  height: 0.875rem;
+  margin: 0;
 }
 
 .gci-popover {

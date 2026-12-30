@@ -1,5 +1,5 @@
 import { defineRendererPlugin, type RendererExtensionContext } from '@acidify/cecilia-plugin-sdk/renderer';
-import { Button, Popover, toast } from '@acidify/cecilia-plugin-sdk/ui';
+import { Button, Popover, Tooltip, toast } from '@acidify/cecilia-plugin-sdk/ui';
 import { useCallback, useEffect, useState } from 'react';
 
 import type { GroupCheckInResult, GroupCheckInStatus, GroupCheckInUpdatedEvent } from './types.ts';
@@ -181,16 +181,20 @@ function GroupCheckInHeaderAction({ ctx, groupUin, online }: GroupCheckInHeaderA
       aria-label="群打卡"
       className="gci-popover"
       trigger={
-        <Button
-          variant="ghost"
-          size="sm"
-          isIconOnly
-          isDisabled={!online}
-          aria-label={record ? '今日已群打卡' : '群打卡'}
-          className="gci-trigger"
-        >
-          <CalendarCheckIcon checked={Boolean(record)} />
-        </Button>
+        <Tooltip content="群打卡" placement="bottom">
+          <Button
+            variant="ghost"
+            size="sm"
+            isIconOnly
+            isDisabled={!online}
+            aria-label={record ? '今日已群打卡' : '群打卡'}
+            className="gci-trigger"
+          >
+            <span className="gci-trigger-icon" aria-hidden="true">
+              <CalendarCheckIcon checked={Boolean(record)} />
+            </span>
+          </Button>
+        </Tooltip>
       }
     >
       <div className="gci-panel">

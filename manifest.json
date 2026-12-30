@@ -4,7 +4,7 @@
   "id": "group-check-in",
   "name": "群打卡",
   "description": "在群聊中一键完成今日群打卡，查看连续打卡天数与群内排名",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Wesley Young",
   "minCeciliaVersion": "0.29.0",
   "permissions": ["protocol:send", "storage"],
