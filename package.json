@@ -1,0 +1,35 @@
+{
+  "name": "cecilia-group-check-in",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Group check-in (OidbSvcTrpcTcp.0xeb7_1) dogfood plugin for Cecilia built with @acidify/cecilia-plugin-sdk and @saltify/typeproto",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "packageManager": "pnpm@12.26.0",
+  "engines": {
+    "node": ">=24.13.0",
+    "pnpm": ">=12 <13"
+  },
+  "scripts": {
+    "dev": "concurrently \"tsdown --watch\" \"vite build --mode development --watch\"",
+    "build:main": "tsdown",
+    "build:renderer": "vite build",
+    "build": "pnpm run build:main && pnpm run build:renderer",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "format": "biome check --write ."
+  },
+  "dependencies": {
+    "@saltify/typeproto": "^0.4.2"
+  },
+  "devDependencies": {
+    "@acidify/cecilia-plugin-sdk": "^0.29.0",
+    "@biomejs/biome": "2.6.4",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.0",
+    "react": "19.3.1",
+    "tsdown": "^0.23.10",
+    "typescript": "7.0.2",
+    "vite": "8.3.5"
+  }
+}
